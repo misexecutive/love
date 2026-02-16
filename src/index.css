@@ -1,0 +1,38 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  @apply bg-soft text-ink;
+  font-family: 'Poppins', ui-sans-serif, system-ui;
+  min-height: 100vh;
+}
+
+body.theme-bright {
+  background-image: radial-gradient(circle at top, #ffe9ef 0%, #ffffff 50%, #ffe9ef 100%);
+}
+
+body.large-text {
+  font-size: 1.05rem;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.bg-romance {
+  background-image: radial-gradient(circle at top, #fff0f5 0%, #ffffff 55%, #fff5f7 100%);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+}
